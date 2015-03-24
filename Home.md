@@ -7,7 +7,6 @@ While installation is covered in the readme file, the Wiki will go over the basi
 2. [Volumes](Volumes)
 3. [DataTypes](DataTypes)
 4. [Crons](Crons)
-5. Protection Window
 
 The application has the following general workflow:
 ![Workflow](http://www.xsnapcourier.com/images/xsc/misc/workflow.png)
