@@ -3,10 +3,10 @@ XSnapCourier Wiki
 While installation is covered in the readme file, the Wiki will go over the basics of how to interact with the application itself. 
 
 # Application Layout
-1. Dashboard
+1. [Dashboard](Dashboard)
 2. [Volumes](Volumes)
 3. [DataTypes](DataTypes)
-4. Crons
+4. [Crons](Crons)
 5. Protection Window
 
 The application has the following general workflow:
