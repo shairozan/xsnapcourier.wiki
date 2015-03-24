@@ -1,5 +1,3 @@
-#DataTypes
-
 ![](http://xsnapcourier.com/images/xsc/datatypes.jpg)
 
 DataTypes are the core of what XSnapCourier needs to do its job. Basically, a datatype is another name for a combination of Snap and retention schedules. In each Datatype, we will have the following Defined:
